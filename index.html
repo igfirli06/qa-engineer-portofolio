@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QA Engineer portfolio covering manual testing, API testing, and test automation.">
+  <meta name="theme-color" content="#f5efdf">
+  <title>QA Engineer Portfolio | Igfirlii </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
+  <header class="site-header">
+    <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="#home" class="brand-link" aria-label="QA Engineer Portfolio home" data-i18n-aria-label="homeLink">
+        <span class="brand-mark">QA</span>
+        <span class="brand-name">QA <span>Portfolio</span></span>
+      </a>
+
+      <div class="desktop-nav">
+        <a class="nav-link" href="#about" data-i18n="navAbout">About</a>
+        <a class="nav-link" href="#skills" data-i18n="navSkills">Skills</a>
+        <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
+        <a class="nav-link" href="#process" data-i18n="navProcess">Testing process</a>
+        <a class="nav-link" href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+
+      <div class="header-actions">
+        <button id="languageToggle" class="language-toggle" type="button" aria-label="Switch to Indonesian">ID</button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="hidden">
+      <div class="mobile-links">
+        <a class="nav-link" href="#about" data-i18n="navAbout">About</a>
+        <a class="nav-link" href="#skills" data-i18n="navSkills">Skills</a>
+        <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
+        <a class="nav-link" href="#process" data-i18n="navProcess">Testing process</a>
+        <a class="nav-link" href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero-banner">
+      <img class="hero-landscape" src="assets/images/hero-banner.jpg" alt="" width="736" height="414" fetchpriority="high">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="hero-kicker" data-i18n="heroEyebrow">Quality Assurance / Software Testing</p>
+          <h1 id="heroTitle" class="hero-title" data-i18n="heroTitle">I look beyond the <span>happy path.</span></h1>
+          <p class="hero-name">Igfirlii</p>
+          <h2 class="hero-role" data-i18n="heroRole">Junior QA Engineer | Manual & Automation Testing</h2>
+          <p class="hero-desc" data-i18n="heroDesc">I enjoy exploring how applications work, validating user flows, and documenting issues clearly to help deliver reliable software experiences.</p>
+          <p class="availability" data-i18n="availability">Open to QA opportunities</p>
+          <div class="hero-actions">
+            <a href="#projects" class="primary-button" data-i18n="viewWork">View QA projects</a>
+            <a href="#contact" class="secondary-button" data-i18n="contactMe">Contact Me</a>
+          </div>
+          <div class="hero-facts">
+            <div><p>3.84</p><p data-i18n="gpa">GPA</p></div>
+            <div><p>D4</p><p data-i18n="degree">Informatics Engineering</p></div>
+            <div><p>QA</p><p data-i18n="focus">Testing Focus</p></div>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="testing-card">
+            <div class="testing-card-header">
+              <div><p class="profile-eyebrow" data-i18n="profileEyebrow">QA / PROFILE</p><p class="profile-title" data-i18n="profileTitle">Testing mindset</p></div>
+              <span class="profile-mark" aria-hidden="true">QA</span>
+            </div>
+            <div class="testing-steps">
+              <div class="testing-step"><span class="icon-tile" aria-hidden="true">01</span><div><p data-i18n="profileOne">Explore</p><p data-i18n="profileOneDesc">Understand requirements and user flows</p></div></div>
+              <div class="testing-step"><span class="icon-tile" aria-hidden="true">02</span><div><p data-i18n="profileTwo">Validate</p><p data-i18n="profileTwoDesc">Check expected results and edge cases</p></div></div>
+              <div class="testing-step"><span class="icon-tile" aria-hidden="true">03</span><div><p data-i18n="profileThree">Document</p><p data-i18n="profileThreeDesc">Report findings with clear evidence</p></div></div>
+            </div>
+            <div class="current-focus-note">
+              <p class="current-focus-title" data-i18n="currentFocus">Current focus</p>
+              <p data-i18n="currentFocusDesc">Building practical QA skills through manual testing, API validation, and test automation practice.</p>
+            </div>
+          </div>
+          <p class="hero-tools" data-i18n="heroTools">Practice tools: Katalon Studio, Postman, Git</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-wrap" aria-labelledby="aboutTitle">
+      <div class="section-heading"><p class="eyebrow" data-i18n="aboutEyebrow">A little about me</p><h2 id="aboutTitle" data-i18n="aboutTitle">Quality starts with <span>curiosity.</span></h2></div>
+      <div class="about-grid">
+        <div class="panel-card">
+          <p class="about-copy" data-i18n="aboutText">I am a D4 Informatics Engineering graduate with a 3.84 GPA and a strong interest in software quality assurance. I have a foundation in web development and software projects, and I am developing my QA practice through test design, functional testing, API testing, and automation with Katalon Studio.</p>
+          <p class="about-copy" data-i18n="aboutText2">My approach is to understand the user journey, test both positive and negative scenarios, and communicate findings in a structured way. I value continuous learning, teamwork, and clear documentation.</p>
+        </div>
+        <div class="panel-card">
+          <h3 class="education-heading" data-i18n="education">Education</h3>
+          <div class="education-path">
+            <p class="education-degree">D4 <span data-i18n="informatics">Informatics Engineering</span></p>
+            <p class="education-school" data-i18n="polytechnic">Politeknik Negeri Jember</p>
+            <p class="education-score">GPA 3.84 / 4.00</p>
+          </div>
+          <div class="experience-block">
+            <h3 class="experience-heading" data-i18n="experience">Related Experience</h3>
+            <p class="experience-role" data-i18n="jobTitle">Software Engineer Intern</p>
+            <p class="experience-meta">PT Artifisial Intelegensia Indonesia · 2024</p>
+            <p class="experience-copy" data-i18n="experienceDesc">Contributed to a web-based application project and practiced software development workflows, testing, and collaboration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-wrap" aria-labelledby="skillsTitle">
+      <div class="section-heading"><p class="eyebrow" data-i18n="skillsEyebrow">What I work with</p><h2 id="skillsTitle" data-i18n="skillsTitle">Skills & <span>toolkit.</span></h2><p class="section-intro" data-i18n="skillsIntro">A practical toolkit, grouped by the kind of QA work it supports.</p></div>
+      <div class="skill-groups">
+        <article class="skill-group manual-group">
+          <p class="skill-label" data-i18n="manualLabel">01 / Manual QA</p>
+          <h3 data-i18n="manual">Manual Testing</h3>
+          <p class="skill-intro" data-i18n="manualDesc">Functional testing, test scenarios, test cases, positive and negative testing.</p>
+          <ul class="skill-list">
+            <li data-i18n="manualItemOne">Functional test scenarios</li>
+            <li data-i18n="manualItemTwo">Positive and negative cases</li>
+            <li data-i18n="manualItemThree">Expected-result checks</li>
+          </ul>
+        </article>
+        <article class="skill-group automation-group">
+          <p class="skill-label" data-i18n="automationLabel">02 / Automation and supporting skills</p>
+          <h3 data-i18n="automation">Test Automation</h3>
+          <p class="skill-intro" data-i18n="automationDesc">Katalon Studio, test steps, assertions, and test execution.</p>
+          <ul class="skill-list">
+            <li data-i18n="automationItemOne">Katalon Studio test execution</li>
+            <li data-i18n="automationItemTwo">Postman and REST API validation</li>
+            <li data-i18n="automationItemThree">Test plans, bug reports, and evidence</li>
+          </ul>
+        </article>
+      </div>
+      <div class="toolkit">
+        <h3 data-i18n="toolkitTitle">Tools and foundations</h3>
+        <div class="toolkit-list">
+          <span class="tech-chip">Katalon Studio</span><span class="tech-chip">Postman</span><span class="tech-chip">Git & GitHub</span><span class="tech-chip">Excel / Google Sheets</span><span class="tech-chip">HTML</span><span class="tech-chip">JavaScript</span><span class="tech-chip">REST API</span><span class="tech-chip">MySQL</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-wrap" aria-labelledby="projectsTitle">
+      <div class="section-heading"><p class="eyebrow" data-i18n="projectsEyebrow">Selected practice</p><h2 id="projectsTitle" data-i18n="projectsTitle">QA <span>projects.</span></h2><p class="section-intro" data-i18n="projectsIntro">A growing collection of testing exercises and practical documentation. Project status is stated transparently.</p></div>
+      <div class="project-grid">
+        
+<article class="project-card">
+  <div class="project-top">
+    <span class="project-number">WEB APP / FUNCTIONAL TESTING</span>
+    <span class="status status-progress">Testing Completed</span>
+  </div>
+
+  <h3>NutriSense: Web Application</h3>
+
+  <p class="project-summary">
+    A web-based nutritional assessment application that provides
+    food categories, food nutrition calculations, and daily
+    nutritional requirement calculations.
+  </p>
+
+<div class="project-detail">
+  <p class="detail-label">Development Methodology</p>
+  <h4>Waterfall Model</h4>
+  <p class="project-copy">
+    NutriSense was developed using the Waterfall Software
+    Development Life Cycle (SDLC), following a sequential
+    development process from requirements analysis to
+    maintenance.
+  </p>
+
+  <div class="project-coverage">
+    <h4>Waterfall Development Phases</h4>
+    <ul>
+      <li><strong>01. Requirement Analysis:</strong>
+        Identifying system requirements and nutritional
+        assessment needs.</li>
+      <li><strong>02. System Design:</strong>
+        Designing the application interface, system
+        architecture, database, and user flows.</li>
+      <li><strong>03. Implementation:</strong>
+        Developing the NutriSense web application and
+        its features.</li>
+      <li><strong>04. Testing:</strong>
+        Performing Black Box Testing and Functional
+        Testing to validate application behavior.</li>
+      <li><strong>05. Deployment:</strong>
+        Deploying the application to Hugging Face Spaces.</li>
+      <li><strong>06. Maintenance:</strong>
+        Maintaining the application and addressing
+        identified issues.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="project-detail">
+  <p class="detail-label">QA Documentation</p>
+  <h4>Software Testing Documentation</h4>
+  <p class="project-copy">
+    Prepared structured testing documentation to support
+    functional validation and ensure application quality.
+  </p>
+
+  <ul>
+    <li><strong>Test Plan:</strong> Testing objectives,
+      scope, strategy, and environment.</li>
+    <li><strong>Test Scenario:</strong> Identification
+      of application features and conditions to test.</li>
+    <li><strong>Test Case:</strong> Detailed test steps,
+      test data, and expected results.</li>
+    <li><strong>Bug Report:</strong> Documentation of
+      identified defects, reproduction steps, and evidence.</li>
+    <li><strong>Test Execution Report:</strong> Recording
+      actual results and PASS/FAIL status.</li>
+    <li><strong>Test Summary Report:</strong> Summary
+      of testing results and overall findings.</li>
+  </ul>
+</div>
+
+  <div class="project-tags">
+    <span class="tech-chip">Black Box Testing</span>
+    <span class="tech-chip">Functional Testing</span>
+    <span class="tech-chip">Positive Testing</span>
+    <span class="tech-chip">Web Testing</span>
+  </div>
+
+  <div class="project-detail">
+    <p class="detail-label">QA Contribution</p>
+    <p class="project-copy">
+      Performed functional testing using the Black Box Testing
+      approach to verify application features, user interactions,
+      navigation, input validation, and nutritional calculations.
+    </p>
+  </div>
+
+  <div class="project-coverage">
+    <p class="detail-label">Scope of Testing</p>
+
+    <h4>01. Food Categories</h4>
+    <ul>
+      <li>Button Lihat Kategori Makanan</li>
+      <li>Food category cards: Buah, Sayur, Daging, Ikan,
+        Beras, Biji-bijian, Rempah-rempah, Umbi-umbian,
+        and Olahan Produk</li>
+      <li>Button Lihat Resep on available food categories</li>
+      <li>Button Kembali ke Halaman Utama</li>
+    </ul>
+
+    <h4>02. Food Nutrition Calculator</h4>
+    <ul>
+      <li>Button Buka Penghitung Bahan</li>
+      <li>Button Tambah untuk menambahkan bahan makanan</li>
+      <li>Input field Berat Makanan (gram)</li>
+      <li>Button Hapus untuk menghapus bahan makanan</li>
+      <li>Multiple food item input</li>
+      <li>Card Total Perhitungan untuk menampilkan total kandungan gizi</li>
+    </ul>
+
+    <h4>03. Daily Nutritional Requirements Calculator</h4>
+    <ul>
+      <li>Card Hitung Kebutuhan Harian</li>
+      <li>Input Umur</li>
+      <li>Input Tinggi Badan (TB)</li>
+      <li>Input Berat Badan (BB)</li>
+      <li>Input Jenis Kelamin</li>
+      <li>Button Kebutuhan Gizi</li>
+      <li>Warning untuk data yang tidak sesuai dengan standar Kemenkes yang digunakan aplikasi</li>
+    </ul>
+  </div>
+
+  <div class="project-detail">
+    <p class="detail-label">Testing Results</p>
+    <p class="project-copy">
+      All executed test scenarios passed based on the expected
+      application behavior. The tested features include food
+      category navigation, food nutrition calculations, and
+      daily nutritional requirement calculations.
+    </p>
+  </div>
+
+  <div class="project-coverage">
+    <p class="detail-label">Testing Limitations</p>
+    <ul>
+      <li>Some food categories do not yet have available food data.</li>
+      <li>For categories such as Ikan with unavailable data,
+        testing was limited to verifying the category card display.</li>
+      <li>The Lihat Resep functionality was not tested for
+        categories without available data.</li>
+    </ul>
+  </div>
+
+  <div class="project-detail">
+    <p class="detail-label">Testing Method</p>
+    <p class="project-copy">
+      Black Box Testing, Functional Testing, and Positive Testing.
+    </p>
+  </div>
+
+  <div class="project-tags">
+    <span class="tech-chip">Test Scenario</span>
+    <span class="tech-chip">Test Execution</span>
+    <span class="tech-chip">Expected Result</span>
+    <span class="tech-chip">Test Documentation</span>
+  </div>
+
+  <p class="project-note">
+    Website:
+    <a href="https://igfirli-nutrisense.hf.space/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Visit NutriSense
+    </a>
+  </p>
+</article>
+
+      </div>
+    </section>
+
+    <section id="process" class="section-wrap process-section" aria-labelledby="processTitle">
+      <div class="section-heading"><p class="eyebrow" data-i18n="processEyebrow">How I approach testing</p><h2 id="processTitle" data-i18n="processTitle">A structured path from <span>brief to findings.</span></h2></div>
+      <ol class="process-list">
+        <li class="process-step"><span class="process-index">01</span><h3 data-i18n="step1">Understand</h3><p data-i18n="step1Desc">Review requirements and identify key user journeys.</p></li>
+        <li class="process-step"><span class="process-index">02</span><h3 data-i18n="step2">Design</h3><p data-i18n="step2Desc">Prepare scenarios, test cases, and expected results.</p></li>
+        <li class="process-step"><span class="process-index">03</span><h3 data-i18n="step3">Execute</h3><p data-i18n="step3Desc">Run tests, compare actual and expected results.</p></li>
+        <li class="process-step"><span class="process-index">04</span><h3 data-i18n="step4">Report</h3><p data-i18n="step4Desc">Record defects, evidence, and test summary.</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section-wrap contact-section" aria-labelledby="contactTitle">
+      <div class="contact-panel">
+        <p class="eyebrow" data-i18n="contactEyebrow">Let's connect</p>
+        <h2 id="contactTitle" data-i18n="contactTitle">Let's talk about software quality.</h2>
+        <p class="contact-desc" data-i18n="contactDesc">I am open to entry-level QA opportunities, collaboration, and learning opportunities. Feel free to reach out.</p>
+        <!-- TODO: Replace these sample destinations before publishing. -->
+        <div class="contact-actions">
+          <a class="primary-button" href="mailto:igfirlii@gmail.com" data-i18n="emailLink">Email (replace sample)</a>
+          <a class="secondary-button" href="https://github.com/igfirli06" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">GitHub (replace sample)</a>
+          <a class="secondary-button" href="https://www.linkedin.com/in/igfirlii-nuur-aziiza-774551229/" target="_blank" rel="noopener noreferrer" data-i18n="linkedinLink">LinkedIn (replace sample)</a>
+        </div>
+        <p class="contact-note" data-i18n="editContact">These are sample links. Replace them with your own contact details before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="year"></span> QA Engineer Portfolio. <span data-i18n="footer">Built with curiosity and a quality mindset.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
