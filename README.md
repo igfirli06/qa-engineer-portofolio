@@ -184,9 +184,9 @@ Academic practice in Software Quality Workshop involving browser automation test
 
 ## 📬 Contact & Professional Links
 
-- **GitHub:** https://github.com/yourusername
-- **LinkedIn:** https://www.linkedin.com/in/yourusername/
-- **Email:** your.email@example.com
+- **GitHub:** https://github.com/igfirli06/
+- **LinkedIn:** https://www.linkedin.com/in/igfirlii-nuur-aziiza-
+- **Email:** igfirliinuur@gmail.com
 - **Portfolio:** Your deployed Vercel website
 
 ---
