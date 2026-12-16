@@ -41,8 +41,7 @@ const translations = {
     step3:"Execute",step3Desc:"Run tests, compare actual and expected results.",step4:"Report",step4Desc:"Record defects, evidence, and test summary.",
     contactEyebrow:"Let's connect",contactTitle:"Let's talk about software quality.",
     contactDesc:"I am open to entry-level QA opportunities, collaboration, and learning opportunities. Feel free to reach out.",
-    emailLink:"Email (replace sample)",githubLink:"GitHub (replace sample)",linkedinLink:"LinkedIn (replace sample)",
-    editContact:"These are sample links. Replace them with your own contact details before publishing.",
+    emailLink:"Email", githubLink:"GitHub", linkedinLink:"LinkedIn", editContact:"Feel free to connect with me through my professional accounts.",
     footer:"Built with curiosity and a quality mindset."
   },
   id: {
