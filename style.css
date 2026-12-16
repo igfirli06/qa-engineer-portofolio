@@ -668,7 +668,10 @@ a[href]:active, button:active { transform: translateY(1px); }
   .menu-toggle, #mobileMenu { display: none; }
   .about-grid { gap: 1.75rem; }
   .panel-card, .project-card { padding: 2rem; }
-  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  .project-grid {
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
   .process-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
