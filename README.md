@@ -146,7 +146,7 @@ Academic practice in Software Quality Workshop involving browser automation test
 ### Software Engineering Internship
 **PT Kutai Timber Indonesia**
 
-**September – December 2024**
+**September – December 2025**
 
 - Participated in the development of FortiLog Insight.
 - Performed application quality testing using Postman and black-box testing.
