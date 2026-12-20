@@ -187,7 +187,7 @@ Academic practice in Software Quality Workshop involving browser automation test
 - **GitHub:** https://github.com/igfirli06/
 - **LinkedIn:** https://www.linkedin.com/in/igfirlii-nuur-aziiza-
 - **Email:** igfirliinuur@gmail.com
-- **Portfolio:** Your deployed Vercel website
+- **Portfolio:** https://qa-engineer-portofolio.vercel.app/
 
 ---
 
